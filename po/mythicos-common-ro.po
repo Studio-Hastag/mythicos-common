@@ -1,0 +1,161 @@
+# MythicOS Common - translation template.
+# Copyright (C) Studio Hastag
+# This file is distributed under the same license as the mythicos-common package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mythicos-common\n"
+"Report-Msgid-Bugs-To: contact@hastag.fr\n"
+"POT-Creation-Date: 2026-12-11 19:42+0000\n"
+"PO-Revision-Date: 2026-12-11 19:42+0000\n"
+"Last-Translator: Studio Hastag <contact@hastag.fr>\n"
+"Language-Team: none\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2;\n"
+
+#: usr/bin/cinnade-remove-application:33
+#: usr/bin/cinnamon-remove-application:33
+#: usr/bin/mythicos-remove-application:33
+msgid ""
+"This menu item is not associated to any package. Do you want to remove it "
+"from the menu anyway?"
+msgstr ""
+"Acest element de meniu nu este asociat cu niciun pachet. Doriți totuși să-l "
+"eliminați din meniu?"
+
+#: usr/bin/cinnade-remove-application:78
+#: usr/bin/cinnamon-remove-application:78
+#: usr/bin/mythicos-remove-application:78
+msgid "The following packages will be removed:"
+msgstr "Următoarele pachete vor fi eliminate:"
+
+#: usr/bin/cinnade-remove-application:85
+#: usr/bin/cinnamon-remove-application:85
+#: usr/bin/mythicos-remove-application:85
+msgid "Packages to be removed"
+msgstr "Pachete de eliminat"
+
+#: usr/bin/cinnade-remove-application:145
+#: usr/bin/cinnamon-remove-application:145
+#: usr/bin/mythicos-remove-application:145
+#, python-format
+msgid "Cannot remove package %s as it is required by a system package."
+msgstr ""
+"Pachetul %s nu poate fi eliminat deoarece este necesar unui pachet de "
+"sistem."
+
+#: usr/bin/cinnade-remove-application:151
+#: usr/bin/cinnamon-remove-application:151
+#: usr/bin/mythicos-remove-application:151
+#, python-format
+msgid "Package %s is a dependency of the following packages:"
+msgstr "Pachetul %s este o dependență a următoarelor pachete:"
+
+#: usr/bin/mythicos-remove-flatpak:59
+msgid "Removing"
+msgstr "Se elimină"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:39
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:110
+msgid "Install"
+msgstr "Instalează"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:40
+msgid "Reinstall"
+msgstr "Reinstalează"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:41
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:120
+msgid "Remove"
+msgstr "Elimină"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:42
+msgid "Purge"
+msgstr "Elimină complet"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:43
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:140
+msgid "Upgrade"
+msgstr "Actualizează"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:44
+msgid "Downgrade"
+msgstr "Revino la o versiune anterioară"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:45
+msgid "Skip upgrade"
+msgstr "Omite actualizarea"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:61
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:145
+msgid "Please take a look at the list of changes below."
+msgstr "Vă rugăm să consultați lista de modificări de mai jos."
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:68
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:155
+msgid "Additional software will be installed"
+msgstr "Software suplimentar va fi instalat"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:70
+msgid "Additional software will be re-installed"
+msgstr "Software suplimentar va fi reinstalat"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:72
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:157
+msgid "Additional software will be removed"
+msgstr "Software suplimentar va fi eliminat"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:74
+msgid "Additional software will be purged"
+msgstr "Software suplimentar va fi eliminat complet"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:76
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:159
+msgid "Additional software will be upgraded"
+msgstr "Software suplimentar va fi actualizat"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:78
+msgid "Additional software will be downgraded"
+msgstr "Software suplimentar va reveni la o versiune anterioară"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:80
+msgid "Updates will be skipped"
+msgstr "Actualizările vor fi omise"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:88
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:168
+msgid "Additional changes are required"
+msgstr "Sunt necesare modificări suplimentare"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:93
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:174
+#, python-format
+msgid "%s will be downloaded in total."
+msgstr "În total vor fi descărcați %s."
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:97
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:178
+#, python-format
+msgid "%s of disk space will be freed."
+msgstr "Vor fi eliberați %s de spațiu pe disc."
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:101
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:182
+#, python-format
+msgid "%s more disk space will be used."
+msgstr "Vor fi folosiți încă %s de spațiu pe disc."
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:106
+msgid "Flatpaks"
+msgstr "Flatpaks"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:251
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:324
+msgid "An error occurred"
+msgstr "A apărut o eroare"

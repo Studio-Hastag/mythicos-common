@@ -1,0 +1,161 @@
+# MythicOS Common - translation template.
+# Copyright (C) Studio Hastag
+# This file is distributed under the same license as the mythicos-common package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mythicos-common\n"
+"Report-Msgid-Bugs-To: contact@hastag.fr\n"
+"POT-Creation-Date: 2026-12-11 19:42+0000\n"
+"PO-Revision-Date: 2026-12-11 19:42+0000\n"
+"Last-Translator: Studio Hastag <contact@hastag.fr>\n"
+"Language-Team: none\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: usr/bin/cinnade-remove-application:33
+#: usr/bin/cinnamon-remove-application:33
+#: usr/bin/mythicos-remove-application:33
+msgid ""
+"This menu item is not associated to any package. Do you want to remove it "
+"from the menu anyway?"
+msgstr ""
+"Este item de menu não está associado a nenhum pacote. Deseja removê-lo do "
+"menu mesmo assim?"
+
+#: usr/bin/cinnade-remove-application:78
+#: usr/bin/cinnamon-remove-application:78
+#: usr/bin/mythicos-remove-application:78
+msgid "The following packages will be removed:"
+msgstr "Os seguintes pacotes serão removidos:"
+
+#: usr/bin/cinnade-remove-application:85
+#: usr/bin/cinnamon-remove-application:85
+#: usr/bin/mythicos-remove-application:85
+msgid "Packages to be removed"
+msgstr "Pacotes a serem removidos"
+
+#: usr/bin/cinnade-remove-application:145
+#: usr/bin/cinnamon-remove-application:145
+#: usr/bin/mythicos-remove-application:145
+#, python-format
+msgid "Cannot remove package %s as it is required by a system package."
+msgstr ""
+"Não é possível remover o pacote %s porque ele é necessário para um pacote do"
+" sistema."
+
+#: usr/bin/cinnade-remove-application:151
+#: usr/bin/cinnamon-remove-application:151
+#: usr/bin/mythicos-remove-application:151
+#, python-format
+msgid "Package %s is a dependency of the following packages:"
+msgstr "O pacote %s é uma dependência dos seguintes pacotes:"
+
+#: usr/bin/mythicos-remove-flatpak:59
+msgid "Removing"
+msgstr "Removendo"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:39
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:110
+msgid "Install"
+msgstr "Instalar"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:40
+msgid "Reinstall"
+msgstr "Reinstalar"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:41
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:120
+msgid "Remove"
+msgstr "Remover"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:42
+msgid "Purge"
+msgstr "Limpar completamente"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:43
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:140
+msgid "Upgrade"
+msgstr "Atualizar"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:44
+msgid "Downgrade"
+msgstr "Reverter versão"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:45
+msgid "Skip upgrade"
+msgstr "Ignorar atualização"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:61
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:145
+msgid "Please take a look at the list of changes below."
+msgstr "Confira a lista de alterações abaixo."
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:68
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:155
+msgid "Additional software will be installed"
+msgstr "O software adicional será instalado"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:70
+msgid "Additional software will be re-installed"
+msgstr "O software adicional será reinstalado"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:72
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:157
+msgid "Additional software will be removed"
+msgstr "O software adicional será removido"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:74
+msgid "Additional software will be purged"
+msgstr "O software adicional será removido completamente"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:76
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:159
+msgid "Additional software will be upgraded"
+msgstr "O software adicional será atualizado"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:78
+msgid "Additional software will be downgraded"
+msgstr "O software adicional será revertido para uma versão anterior"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:80
+msgid "Updates will be skipped"
+msgstr "As atualizações serão ignoradas"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:88
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:168
+msgid "Additional changes are required"
+msgstr "São necessárias alterações adicionais"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:93
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:174
+#, python-format
+msgid "%s will be downloaded in total."
+msgstr "Serão baixados %s no total."
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:97
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:178
+#, python-format
+msgid "%s of disk space will be freed."
+msgstr "Serão liberados %s de espaço em disco."
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:101
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:182
+#, python-format
+msgid "%s more disk space will be used."
+msgstr "Serão usados mais %s de espaço em disco."
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:106
+msgid "Flatpaks"
+msgstr "Flatpaks"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:251
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: usr/lib/python3/dist-packages/mythiccommon/installer/dialogs.py:324
+msgid "An error occurred"
+msgstr "Ocorreu um erro"

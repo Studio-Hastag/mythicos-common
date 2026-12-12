@@ -1,0 +1,6 @@
+debian/mythicos-common
+debian/*.substvars
+debian/debhelper-build-stamp
+debian/.debhelper
+debian/files
+usr/share/mythicos/locale/

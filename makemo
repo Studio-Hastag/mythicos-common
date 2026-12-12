@@ -1,0 +1,19 @@
+#!/bin/bash
+# Compile les po/*.po en .mo dans usr/share/mythicos/locale/<langue>/LC_MESSAGES/
+# (même arborescence que celle produite par debian/rules lors du build).
+# Utile pour tester avec ./test sans passer par la construction du .deb.
+set -e
+cd "$(dirname "$0")"
+
+DOMAIN=mythicos-common
+LOCALEDIR=usr/share/mythicos/locale
+
+for po in po/*.po; do
+    [ -e "$po" ] || continue
+    lang=$(basename "$po" .po)
+    lang=${lang#$DOMAIN-}
+    mkdir -p "$LOCALEDIR/$lang/LC_MESSAGES"
+    msgfmt --check -o "$LOCALEDIR/$lang/LC_MESSAGES/$DOMAIN.mo" "$po"
+done
+
+echo "Fichiers .mo générés dans $LOCALEDIR"

@@ -1,0 +1,31 @@
+#!/bin/bash
+# Extrait les chaînes traduisibles dans mythicos-common.pot (à la racine),
+# puis met à jour les fichiers po/mythicos-common-<langue>.po existants
+# (et crée ceux qui manquent d'après po/LINGUAS).
+set -e
+cd "$(dirname "$0")"
+
+DOMAIN=mythicos-common
+
+xgettext --language=Python --keyword=_ --from-code=UTF-8 \
+    --package-name="$DOMAIN" --copyright-holder="Studio Hastag" \
+    --msgid-bugs-address=contact@hastag.fr \
+    --output="$DOMAIN.pot" \
+    usr/bin/* \
+    usr/lib/python3/dist-packages/mythiccommon/*.py \
+    usr/lib/python3/dist-packages/mythiccommon/installer/*.py \
+    usr/lib/mythicos/common/*
+
+# En-tête propre (xgettext met des valeurs par défaut)
+sed -i 's/^# SOME DESCRIPTIVE TITLE\./# MythicOS Common - translation template./; s/^# Copyright (C) YEAR Studio Hastag/# Copyright (C) Studio Hastag/; /^# FIRST AUTHOR/d; /^#, fuzzy$/d; s/charset=CHARSET/charset=UTF-8/' "$DOMAIN.pot"
+
+for lang in $(cat po/LINGUAS); do
+    po="po/$DOMAIN-$lang.po"
+    if [ -e "$po" ]; then
+        msgmerge --quiet --update --backup=none "$po" "$DOMAIN.pot"
+    else
+        msginit --no-translator --input="$DOMAIN.pot" --locale="$lang.UTF-8" --output-file="$po" >/dev/null 2>&1
+    fi
+done
+
+echo "$DOMAIN.pot et $(ls po/*.po | wc -l) fichiers .po à jour."
